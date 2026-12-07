@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="150 receitas de amigurumi com temas católicos, Guia Base com os pontos essenciais, lista de materiais de cada peça e plano de 30 dias — para presentear e decorar com fé. Por R$37,90." />
+<link rel="icon" href="data:," />
+<title>Amigurumi Católico — 150 Receitas para Presentear e Decorar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF9F3;
+  --bg-soft:#FDF0E6;
+  --surface:#FFFFFF;
+  --surface-warm:#FFF4E9;
+  --ink:#3D2C22;
+  --ink-soft:#6B5748;
+  --ink-faint:#8A7663;
+  --line:#EEDDCB;
+  --accent:#B85C33;
+  --accent-dark:#9A4A27;
+  --accent-soft:#FBE9DC;
+  --blue:#2F5D8A;
+  --blue-soft:#E8F0F7;
+  --gold:#C49A3C;
+  --gold-soft:#FBF3DC;
+  --green:#3E7C4F;
+  --green-soft:#EAF4EC;
+  --red-soft:#FBEAEA;
+  --red:#A8433A;
+  --shadow:0 10px 30px rgba(90,55,25,.10);
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#211914;
+    --bg-soft:#2A1E16;
+    --surface:#2E2119;
+    --surface-warm:#33251B;
+    --ink:#F5E9DC;
+    --ink-soft:#D8C3AE;
+    --ink-faint:#B49B82;
+    --line:#4A3626;
+    --accent:#E08A5C;
+    --accent-dark:#E08A5C;
+    --accent-soft:#3D281C;
+    --blue:#8FB6D9;
+    --blue-soft:#263646;
+    --gold:#E3BC62;
+    --gold-soft:#3A3018;
+    --green:#8FC79B;
+    --green-soft:#24382A;
+    --red-soft:#3D2422;
+    --red:#E8A09A;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.15;margin:0;color:var(--ink)}
+p{margin:0}
+a{color:var(--accent-dark)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--ink);color:#FFF6EC;text-align:center;font-size:13.5px;font-weight:800;letter-spacing:.02em;padding:10px 16px}
+@media (prefers-color-scheme: dark){.topbar{background:#120C08}}
+.topbar strong{color:#F2C879}
+
+/* HERO */
+.hero{padding:34px 0 10px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--blue-soft);color:var(--blue);font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+.hero h1{font-size:clamp(2rem,8.5vw,3.1rem);margin:20px auto 0;max-width:640px}
+.hero h1 em{font-style:normal;color:var(--accent);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
+.sub{font-size:clamp(1.02rem,4.4vw,1.2rem);color:var(--ink-soft);max-width:600px;margin:18px auto 0;line-height:1.65}
+.sub strong{color:var(--ink)}
+.hero-img{margin:26px auto 0;max-width:560px;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--surface)}
+.hero-img img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero-img figcaption{font-size:13px;color:var(--ink-faint);padding:10px 14px;background:var(--surface);text-align:center}
+.price-line{margin:22px auto 0;font-size:15px;color:var(--ink-soft)}
+.price-line strong{font-size:26px;color:var(--ink)}
+.price-line s{color:var(--ink-faint)}
+
+/* MOCKUP + VEJA POR DENTRO + CONTAGEM */
+.mockup{margin:26px auto 0;max-width:560px}
+.mockup img{width:100%;border-radius:22px;box-shadow:var(--shadow);border:6px solid var(--surface)}
+.mockup figcaption{font-size:13px;color:var(--ink-faint);text-align:center;margin-top:10px}
+.peek{display:block;margin:16px auto 0;max-width:560px;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;background:var(--surface)}
+.peek img{width:100%;aspect-ratio:3/1;object-fit:cover;object-position:center 32%}
+.peek span{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 14px;font-weight:900;font-size:15px;color:var(--accent-dark);text-align:center}
+.counts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px auto 0;max-width:620px}
+.counts span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:800;color:var(--ink-soft)}
+.counts span strong{color:var(--ink)}
+.guarantee-line{display:flex;gap:10px;align-items:flex-start;max-width:560px;margin:18px auto 0;background:var(--green-soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;font-size:14.5px;color:var(--ink-soft)}
+.guarantee-line svg{flex:0 0 auto;color:var(--green);margin-top:2px}
+.guarantee-line strong{color:var(--ink)}
+.inside-img{margin:22px 0 0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.inside-img img{width:100%}
+
+/* PLANO 30 DIAS */
+.plan-card{margin-top:28px;background:var(--blue-soft);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;text-align:center}
+.plan-card h3{font-size:1.35rem;margin-bottom:8px}
+.plan-card p{color:var(--ink-soft);font-size:15.5px;max-width:520px;margin:0 auto}
+.plan{display:grid;gap:12px;margin-top:14px}
+@media(min-width:640px){.plan{grid-template-columns:1fr 1fr}}
+.phase{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
+.phase .when{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);font-weight:900;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.phase h3{font-size:1.15rem;margin-bottom:7px}
+.phase p{font-size:15px;color:var(--ink-soft)}
+.anchor-note{max-width:480px;margin:16px auto 0;font-size:14.5px;color:var(--ink-soft)}
+.anchor-note strong{color:var(--accent-dark)}
+.final-guarantee{max-width:560px;margin:16px auto 0;font-size:14.5px;color:var(--ink-soft);background:var(--green-soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.final-guarantee strong{color:var(--ink)}
+
+/* CTA */
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:560px;margin:16px auto 0;background:var(--accent);color:#fff !important;text-decoration:none;font-weight:900;font-size:clamp(.95rem,4.2vw,1.08rem);letter-spacing:.01em;text-align:center;padding:19px 20px;border-radius:16px;box-shadow:0 12px 24px rgba(184,92,51,.32);min-height:60px;line-height:1.3}
+.cta:active{transform:scale(.99)}
+.cta svg{flex:0 0 auto}
+.secure{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin:16px auto 0;font-size:13.5px;font-weight:700;color:var(--ink-soft)}
+.secure span{display:inline-flex;align-items:center;gap:6px}
+.secure svg{color:var(--green)}
+
+/* SECTIONS */
+section{padding:44px 0 6px}
+.kicker{font-size:13px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);text-align:center}
+section h2{font-size:clamp(1.6rem,6.5vw,2.15rem);text-align:center;margin:10px auto 0;max-width:600px}
+.lead{text-align:center;color:var(--ink-soft);max-width:580px;margin:14px auto 0}
+
+/* PAIN */
+.pains{display:grid;gap:14px;margin-top:28px}
+@media(min-width:640px){.pains{grid-template-columns:1fr 1fr 1fr}}
+.pain{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
+.pain .ic{width:46px;height:46px;border-radius:13px;background:var(--red-soft);color:var(--red);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.pain h3{font-size:1.18rem;margin-bottom:8px}
+.pain p{font-size:15.5px;color:var(--ink-soft)}
+.turn{background:var(--accent-soft);border-radius:var(--radius);padding:24px 22px;margin-top:22px;text-align:center}
+.turn p{font-size:17.5px}
+.turn strong{color:var(--accent-dark)}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:28px}
+.gallery figure{margin:0;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gallery figcaption{font-size:12.5px;font-weight:800;text-align:center;padding:9px 6px;color:var(--ink-soft);line-height:1.35}
+.gallery-note{text-align:center;font-size:13.5px;color:var(--ink-faint);margin-top:12px}
+
+/* INSIDE */
+.inside{display:grid;gap:14px;margin-top:28px}
+@media(min-width:640px){.inside{grid-template-columns:1fr 1fr}}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.item .num{display:inline-flex;align-items:center;justify-content:center;background:var(--gold-soft);color:var(--gold);border:1px solid var(--line);font-weight:900;font-size:13px;padding:5px 11px;border-radius:999px;margin-bottom:12px}
+.item h3{font-size:1.25rem;margin-bottom:8px}
+.item p{font-size:15.5px;color:var(--ink-soft)}
+.item ul{margin:12px 0 0;padding:0;list-style:none}
+.item li{font-size:15px;color:var(--ink-soft);padding:5px 0 5px 26px;position:relative}
+.item li::before{content:"";position:absolute;left:2px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.themes{background:var(--surface-warm);border:1px dashed var(--gold);border-radius:var(--radius);padding:22px;margin-top:14px}
+.themes h3{font-size:1.15rem;text-align:center;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:800;color:var(--ink-soft)}
+
+/* STEPS */
+.steps{display:grid;gap:12px;margin-top:28px;counter-reset:step}
+@media(min-width:640px){.steps{grid-template-columns:1fr 1fr 1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;text-align:center}
+.step .n{width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.12rem;margin-bottom:6px}
+.step p{font-size:15px;color:var(--ink-soft)}
+.process-img{margin-top:22px;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.process-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+
+/* FOR WHOM */
+.whom{display:grid;gap:14px;margin-top:28px}
+@media(min-width:640px){.whom{grid-template-columns:1fr 1fr}}
+.who{border-radius:var(--radius);padding:24px 22px;border:1px solid var(--line)}
+.who.yes{background:var(--green-soft)}
+.who.no{background:var(--surface)}
+.who h3{font-size:1.2rem;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+.who ul{list-style:none;margin:0;padding:0}
+.who li{padding:7px 0 7px 30px;position:relative;font-size:15.5px;color:var(--ink-soft)}
+.who li svg{position:absolute;left:0;top:9px}
+.who.yes li svg{color:var(--green)}
+.who.no li svg{color:var(--red)}
+
+/* PRICE BOX */
+.price-box{background:var(--surface);border:2px solid var(--accent);border-radius:24px;padding:30px 24px;margin-top:28px;box-shadow:var(--shadow);text-align:center}
+.price-box .pb-kicker{font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.price-box h3{font-size:1.5rem;margin-top:8px}
+.stack{text-align:left;max-width:440px;margin:22px auto 0;display:grid;gap:0}
+.stack div{display:flex;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px dashed var(--line);font-size:15.5px}
+.stack div span:first-child{color:var(--ink-soft)}
+.stack div span:last-child{font-weight:800;white-space:nowrap}
+.big-price{margin-top:24px}
+.big-price .cur{font-size:20px;font-weight:800;color:var(--ink-soft);vertical-align:top}
+.big-price .val{font-family:"DM Serif Display",serif;font-size:64px;line-height:1;color:var(--ink)}
+.big-price .cents{font-size:24px;font-weight:900;color:var(--ink)}
+.pay-note{font-size:14px;color:var(--ink-soft);margin-top:10px}
+.link-note{font-size:12.5px;color:var(--ink-faint);margin-top:12px;word-break:break-all}
+.link-note code{background:var(--bg-soft);padding:2px 6px;border-radius:6px;font-size:12px}
+
+/* GUARANTEE */
+.guarantee{background:var(--blue-soft);border-radius:24px;padding:30px 24px;margin-top:28px;text-align:center;border:1px solid var(--line)}
+.guarantee .seal{width:74px;height:74px;margin:0 auto 16px;border-radius:50%;background:var(--surface);border:2px dashed var(--blue);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--blue)}
+.guarantee .seal strong{font-size:24px;line-height:1;font-family:"DM Serif Display",serif}
+.guarantee .seal small{font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.guarantee h3{font-size:1.45rem;margin-bottom:10px}
+.guarantee p{color:var(--ink-soft);max-width:520px;margin:0 auto;font-size:15.5px}
+
+/* FAQ */
+.faq{margin-top:26px;display:grid;gap:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:18px 20px;font-weight:800;font-size:16.5px;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary .chev{flex:0 0 auto;color:var(--accent);transition:transform .2s}
+details[open ] summary .chev{transform:rotate(180deg)}
+details .ans{padding:0 20px 19px;color:var(--ink-soft);font-size:15.5px}
+
+/* FINAL */
+.final{text-align:center;padding-bottom:14px}
+.final h2{max-width:560px}
+
+/* PENDENCY */
+.pendency{margin:36px 0 0;border:2px dashed var(--gold);background:var(--gold-soft);border-radius:16px;padding:18px 20px;font-size:14px;color:var(--ink-soft)}
+.pendency strong{color:var(--ink)}
+.pendency code{word-break:break-all;background:var(--surface);padding:2px 6px;border-radius:6px;font-size:13px}
+footer{padding:30px 0 110px;text-align:center;color:var(--ink-faint);font-size:13.5px}
+footer p+p{margin-top:6px}
+
+/* STICKY */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.10);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px}
+.sticky .sp{line-height:1.2;white-space:nowrap}
+.sticky .sp small{display:block;font-size:11.5px;font-weight:800;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.05em}
+.sticky .sp strong{font-size:21px}
+.sticky a{flex:1;background:var(--accent);color:#fff;text-decoration:none;font-weight:900;font-size:13.5px;text-align:center;padding:12px 10px;border-radius:12px;min-height:52px;display:flex;align-items:center;justify-content:center;line-height:1.25}
+@media(max-width:360px){.sticky .sp{display:none}.sticky a{font-size:14.5px}}
+@media(min-width:760px){.sticky{justify-content:center}.sticky a{max-width:480px;flex:none;padding-left:28px;padding-right:28px} footer{padding-bottom:40px}}
+
+/* MOBILE: hero mais compacto para o primeiro CTA aparecer mais acima */
+@media(max-width:480px){
+  .hero{padding:20px 0 6px}
+  .mockup{max-width:300px;margin-top:18px}
+}
+</style>
+<!-- Meta Pixel - ID 2202247643705698 (novo, único para os 5 produtos) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2202247643705698');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2202247643705698&ev=PageView&noscript=1"
+/></noscript>
+<!-- /Meta Pixel -->
+</head>
+<body>
+
+<div class="topbar">AMIGURUMI CATÓLICO &nbsp;•&nbsp; <strong>150 RECEITAS</strong> &nbsp;•&nbsp; ACESSO IMEDIATO PELA KIWIFY</div>
+
+<header class="hero wrap">
+  <span class="badge">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M7 7h10"/></svg>
+    Para artesãs católicas
+  </span>
+  <h1>Crochete santinhas para <em>presentear</em> e decorar sua casa com fé</h1>
+  <p class="sub">São <strong>150 receitas de amigurumi com temas católicos</strong>, com Guia Base, lista de materiais de cada peça e plano de 30 dias — para você crochetar com calma e transformar cada peça em um presente cheio de significado ou em um cantinho de fé na sua casa.</p>
+
+  <figure class="mockup">
+    <img src="assets/mockup-capa.webp" alt="Mockup do material Amigurumi Católico: livro com santinha e anjinhos de crochê na capa, cercado de novelos de fio e peças prontas" />
+    <figcaption>O material completo: 150 receitas com passo a passo resumido, para ler no celular, tablet ou computador</figcaption>
+  </figure>
+
+  <a class="peek" href="#dentro">
+    <img src="assets/mockup-hero.webp" alt="Peças prontas de amigurumi católico — santinhas, anjinhos e personagens bíblicos em crochê — sendo crochetadas à mão" />
+    <span>Veja por dentro: as peças prontas e o que você recebe
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </span>
+  </a>
+
+  <div class="counts" aria-label="O que você recebe, em números">
+    <span><strong>150</strong> receitas</span>
+    <span><strong>8</strong> categorias</span>
+    <span><strong>Plano de 30 dias</strong> incluso</span>
+    <span>Lista de materiais <strong>de cada peça</strong></span>
+    <span><strong>Guia Base</strong> com os pontos essenciais</span>
+  </div>
+
+  <p class="price-line">Tudo isso por apenas <strong>R$37,90</strong> — pagamento único, sem mensalidade</p>
+  <a class="cta" href="https://pay.kiwify.com.br/AIO5jPL">
+    QUERO AS 150 RECEITAS POR R$37,90
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+  <div class="secure">
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Acesso imediato</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Garantia de 7 dias</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Pix ou cartão</span>
+  </div>
+  <p class="guarantee-line">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg>
+    <span><strong>Garantia de 7 dias:</strong> Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.</span>
+  </p>
+</header>
+
+<main class="wrap">
+
+  <!-- DOR -->
+  <section aria-labelledby="dor-titulo">
+    <p class="kicker">Você sente isso?</p>
+    <h2 id="dor-titulo">Você sabe crochetar. O que falta é inspiração para presentear e decorar.</h2>
+    <p class="lead">A técnica você já tem. O que falta é um repertório de temas católicos prontos para transformar o seu crochê em presente com significado e em decoração cheia de fé.</p>
+
+    <div class="pains">
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6"/></svg></div>
+        <h3>Não sabe o que crochetar para presentear</h3>
+        <p>Você abre o celular, salva mil ideias, mas na hora de começar fica travada: “será que ela vai gostar?” E o tempo passa sem nenhuma peça pronta para o batizado, a primeira comunhão ou o Dia das Mães.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-2 13H5L3 8M1 3h4l2.6 12.4M16 10a4 4 0 11-8 0"/></svg></div>
+        <h3>As peças ficam prontas… e sem destino</h3>
+        <p>Você faz peças lindas, mas elas acabam guardadas na gaveta. Não é falta de talento: é falta de uma ocasião em mente. Peça católica tem data e significado o ano inteiro — batizado, primeira comunhão, Crisma, Dia das Mães, Natal.</p>
+      </article>
+      <article class="pain">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c-.7-1-2.6-1.5-5-1.5-3 0-5 1.3-5 3.2 0 4.6 10 2.4 10 7 0 1.9-2 3.3-5 3.3-2.4 0-4.3-.6-5-1.7"/></svg></div>
+        <h3>Compra material sem planejar — e sobra fio</h3>
+        <p>Sem a lista na mão, você compra fio a mais, percebe no meio da peça que faltou uma cor ou gasta com material que nem vai usar. No fim, sobra novelo guardado e a peça fica pela metade.</p>
+      </article>
+    </div>
+
+    <div class="turn">
+      <p>Com <strong>150 receitas prontas de temas católicos</strong>, você não precisa mais inventar o que fazer: é escolher a receita, separar o material da lista e crochetar já pensando em quem vai receber — ou em qual cantinho da casa a peça vai enfeitar.</p>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section aria-labelledby="galeria-titulo">
+    <p class="kicker">Temas para cada ocasião</p>
+    <h2 id="galeria-titulo">Santinhas que viram presente, lembrancinha e decoração</h2>
+    <p class="lead">Peça católica é presente com significado — e também enfeita a casa e a paróquia com fé. Por isso ela combina com qualquer época do ano: batizado, primeira comunhão, Crisma, Dia das Mães e Natal. As 150 receitas estão organizadas em 8 categorias, para você achar rápido o tema de cada ocasião.</p>
+    <div class="gallery">
+      <figure>
+        <img src="assets/fatima.webp" alt="Amigurumi de Nossa Senhora de Fátima em crochê branco com detalhes dourados, coroa e terço de pérolas" loading="lazy" />
+        <figcaption>Nossa Senhora de Fátima</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/santa-rita.jpg" alt="Amigurumi de santa em crochê com véu, hábito preto com detalhes dourados, cruz e terço" loading="lazy" />
+        <figcaption>Santinhas e santas</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/lourdes.jpg" alt="Amigurumi de Nossa Senhora em crochê com manto, coroa dourada e terço, sobre fundo rosa" loading="lazy" />
+        <figcaption>Nossa Senhora de Lourdes</figcaption>
+      </figure>
+    </div>
+    <figure class="inside-img">
+      <img src="assets/mockup-apresentacao.webp" alt="Apresentação do Amigurumi Católico com nove peças prontas em crochê: Nossa Senhora, anjinhos, São Francisco, São José, Espírito Santo e Menino Jesus na manjedoura" loading="lazy" />
+    </figure>
+    <p class="gallery-note">Fotos ilustrativas do estilo das peças. As receitas trazem o passo a passo resumido, em etapas numeradas, de cada tema.</p>
+    <a class="cta" href="https://pay.kiwify.com.br/AIO5jPL">QUERO AS 150 RECEITAS POR R$37,90</a>
+  </section>
+
+  <!-- O QUE ESTÁ DENTRO -->
+  <section id="dentro" aria-labelledby="dentro-titulo">
+    <p class="kicker">O que está dentro</p>
+    <h2 id="dentro-titulo">Tudo o que você recebe, sem enrolação</h2>
+    <p class="lead">Não é só uma lista de receitas soltas. São <strong>150 receitas contadas, organizadas em 8 categorias</strong>, mais o Guia Base, a lista de materiais de cada peça e o plano de 30 dias — o material completo para fazer a peça, presentear quem você ama e decorar a sua casa.</p>
+
+    <div class="inside">
+      <article class="item">
+        <span class="num">ITEM 01</span>
+        <h3>150 receitas em 8 categorias</h3>
+        <p>Receitas escritas e organizadas em 8 categorias, para você nunca mais ficar sem ideia do que crochetar — e achar em segundos a receita certa para cada ocasião: um presente de batizado, uma lembrança de primeira comunhão ou uma peça para o seu cantinho de oração.</p>
+        <ul>
+          <li>Anjinhos, santos e santas mais queridos</li>
+          <li>Terços e mini terços para presentear</li>
+          <li>Presépio, Páscoa e Natal — as datas do ano</li>
+          <li>Batizado e Primeira Comunhão — lembrancinhas</li>
+        </ul>
+      </article>
+      <article class="item">
+        <span class="num">ITEM 02</span>
+        <h3>Guia Base com os pontos essenciais</h3>
+        <p>O Guia Base revisa os pontos essenciais — anel mágico, ponto baixo, aumento e diminuição — e explica as bases que se repetem nas receitas, para você acompanhar qualquer receita com segurança, mesmo nas primeiras peças.</p>
+        <ul>
+          <li>Consulte sempre que travar num ponto</li>
+          <li>Pontos explicados uma vez, usados em todas as receitas</li>
+          <li>Ideal para tirar dúvida na hora de montar</li>
+        </ul>
+      </article>
+      <article class="item">
+        <span class="num">ITEM 03</span>
+        <h3>Lista de materiais de cada peça</h3>
+        <p>Nada de comprar fio errado ou faltar material no meio da peça. Cada receita vem com a lista do que você vai precisar antes de começar.</p>
+        <ul>
+          <li>Fios, cores e agulha indicados</li>
+          <li>Enchimento, olhos e acessórios</li>
+          <li>Sem desperdício e sem retrabalho</li>
+        </ul>
+      </article>
+      <article class="item">
+        <span class="num">ITEM 04</span>
+        <h3>Plano de 30 dias para iniciantes</h3>
+        <p>Um roteiro dia a dia, 20 a 30 minutos por dia: na Semana 1 você termina o Anjinho da Guarda (Receita 1); na Semana 2, peças rápidas; na Semana 3, sua primeira santa — Nossa Senhora Aparecida (Receita 21); na Semana 4, presépio, batizado e comunhão, e o seu primeiro kit de presente montado.</p>
+        <ul>
+          <li>1 peça por vez, na ordem certa</li>
+          <li>20 a 30 minutos por dia</li>
+          <li>Do primeiro ponto ao kit de presente pronto</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="themes">
+      <h3>As 8 categorias das 150 receitas:</h3>
+      <div class="chips">
+        <span class="chip">1 · Anjinhos (20)</span>
+        <span class="chip">2 · Santos e Santas (25)</span>
+        <span class="chip">3 · Terços e Mini Terços (20)</span>
+        <span class="chip">4 · Presépio (20)</span>
+        <span class="chip">5 · Páscoa (15)</span>
+        <span class="chip">6 · Natal (20)</span>
+        <span class="chip">7 · Batizado (15)</span>
+        <span class="chip">8 · Primeira Comunhão (15)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section aria-labelledby="como-titulo">
+    <p class="kicker">Simples assim</p>
+    <h2 id="como-titulo">Da compra à primeira peça em 3 passos</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Garanta o acesso</h3>
+        <p>Clique no botão, pague R$37,90 na Kiwify com Pix ou cartão e receba o acesso no seu e-mail na hora.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Escolha a receita</h3>
+        <p>Abra as 150 receitas, escolha o tema, revise o Guia Base e separe os materiais da lista.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Crochete e presenteie</h3>
+        <p>Faça a peça e presenteie quem você ama — ou monte o seu cantinho de fé em casa e na paróquia.</p>
+      </div>
+    </div>
+    <div class="process-img">
+      <img src="assets/processo.jpg" alt="Mãos crochetando a base de um amigurumi em mesa de madeira, com novelos de fio, agulhas e enchimento ao lado" loading="lazy" />
+    </div>
+    <a class="cta" href="https://pay.kiwify.com.br/AIO5jPL">QUERO AS 150 RECEITAS POR R$37,90</a>
+  </section>
+
+  <!-- PLANO DE 30 DIAS -->
+  <section aria-labelledby="plano-titulo">
+    <p class="kicker">Plano de 30 dias</p>
+    <h2 id="plano-titulo">Suas primeiras peças prontas em 30 dias</h2>
+    <p class="lead">Você não precisa fazer as 150 receitas de uma vez. Siga este roteiro com o material: comece pelo Guia Base e pela primeira peça, depois avance uma semana por vez — do primeiro ponto ao kit de presente pronto.</p>
+
+    <div class="plan-card">
+      <h3>Comece pelo Guia Base</h3>
+      <p>Antes da primeira receita, leia o Guia Base do livro: ele revisa os pontos essenciais — anel mágico, ponto baixo, aumento e diminuição — e as bases que se repetem nas receitas, para você acompanhar qualquer uma das 150 com segurança, mesmo nas primeiras peças.</p>
+    </div>
+
+    <div class="plan">
+      <div class="phase">
+        <span class="when">Dias 1 a 7</span>
+        <h3>Base e primeira peça</h3>
+        <p>Revise o Guia Base, separe os materiais da lista da receita e faça o Anjinho da Guarda completo (Receita 1), do anel mágico ao acabamento.</p>
+      </div>
+      <div class="phase">
+        <span class="when">Dias 8 a 14</span>
+        <h3>Repetir para ganhar rapidez</h3>
+        <p>Peças pequenas e rápidas — o chaveiro (Receita 3) e o anjinho em oração (Receita 2) — até o ponto ficar automático e você ter a primeira peça para presentear.</p>
+      </div>
+      <div class="phase">
+        <span class="when">Dias 15 a 21</span>
+        <h3>Santos e devoção</h3>
+        <p>Sua primeira santa — Nossa Senhora Aparecida (Receita 21) — e o primeiro terço mini (Receita 47).</p>
+      </div>
+      <div class="phase">
+        <span class="when">Dias 22 a 30</span>
+        <h3>Coleção pronta para presentear e decorar</h3>
+        <p>Presépio (Receita 66), lembrancinha de batizado (Receita 121) e comunhão (Receitas 136/137) — e a montagem do seu primeiro kit de presente, com cartão e embalagem.</p>
+      </div>
+    </div>
+    <a class="cta" href="https://pay.kiwify.com.br/AIO5jPL">QUERO COMEÇAR MEU PLANO DE 30 DIAS</a>
+  </section>
+
+  <!-- PARA QUEM É -->
+  <section aria-labelledby="quem-titulo">
+    <p class="kicker">Seja honesta com você</p>
+    <h2 id="quem-titulo">Para quem é — e para quem não é</h2>
+    <div class="whom">
+      <div class="who yes">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> É para você se…</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Você já faz crochê — mesmo que seja o básico — e quer presentear com peças feitas por você</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Você é católica e quer unir fé e carinho em um trabalho feito à mão</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Você fica sem ideia do que produzir e quer receitas prontas para seguir</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Você quer decorar sua casa e o seu cantinho de oração com peças de fé</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Você quer presentear a família em batizados, primeira comunhão, Crisma, Dia das Mães e Natal</li>
+        </ul>
+      </div>
+      <div class="who no">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg> Não é para você se…</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>Você nunca pegou numa agulha e espera aprender crochê do zero absoluto aqui — este material é de receitas para quem já conhece os pontos básicos</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>Você procura as peças prontas para decorar — aqui você recebe as receitas para fazer as suas</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>Você quer resultado sem colocar a mão na massa — receita boa ajuda, mas o presente só existe se você crochetar</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREÇO -->
+  <section id="comprar" aria-labelledby="preco-titulo">
+    <p class="kicker">Investimento</p>
+    <h2 id="preco-titulo">Menos que um novelo por mês de ideias</h2>
+    <p class="lead">Pagamento único. Você paga uma vez e o material é seu para usar em todos os seus presentes e na decoração da sua casa.</p>
+
+    <div class="price-box">
+      <p class="pb-kicker">Amigurumi Católico — pacote completo</p>
+      <h3>Tudo o que você leva:</h3>
+      <div class="stack">
+        <div><span>150 receitas em 8 categorias</span><span>Incluso</span></div>
+        <div><span>Plano de 30 dias para iniciantes</span><span>Incluso</span></div>
+        <div><span>Lista de materiais de cada uma das 150 peças</span><span>Incluso</span></div>
+        <div><span>Guia Base com os pontos essenciais</span><span>Incluso</span></div>
+        <div><span>Acesso imediato pela Kiwify</span><span>Incluso</span></div>
+        <div><span>Garantia incondicional</span><span>7 dias</span></div>
+      </div>
+      <div class="big-price">
+        <span class="cur">R$</span><span class="val">37</span><span class="cents">,90</span>
+      </div>
+      <p class="anchor-note">Faça as contas: são <strong>150 receitas por R$37,90 — cerca de R$0,25 por receita</strong>. Com um único material, você prepara presentes para o ano inteiro — batizado, primeira comunhão, Crisma, Dia das Mães e Natal — e ainda decora a casa com fé.</p>
+      <p class="pay-note">Pagamento único na Kiwify • Pix ou cartão • Acesso enviado para o seu e-mail</p>
+      <a class="cta" href="https://pay.kiwify.com.br/AIO5jPL">QUERO AS 150 RECEITAS POR R$37,90</a>
+    </div>
+
+    <div class="guarantee">
+      <div class="seal"><strong>7</strong><small>dias</small></div>
+      <h3>Garantia de 7 dias, sem letra miúda</h3>
+      <p>Entre, veja as receitas, o Guia Base e o plano de 30 dias. <strong>Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.</strong> Basta pedir o reembolso pela Kiwify dentro do prazo. O risco é nosso, não seu.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section aria-labelledby="faq-titulo">
+    <p class="kicker">Dúvidas frequentes</p>
+    <h2 id="faq-titulo">Perguntas de quem também faz crochê</h2>
+    <div class="faq">
+      <details>
+        <summary>Preciso saber crochê avançado?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>Não. Você precisa conhecer os pontos básicos do crochê e do amigurumi (anel mágico, ponto baixo, aumento e diminuição). As receitas são escritas de forma direta, com passo a passo resumido em etapas numeradas, e o Guia Base explica os pontos e as bases que se repetem nas receitas, para você acompanhar com calma. Se você já fez qualquer amigurumi simples, consegue acompanhar.</p></div>
+      </details>
+      <details>
+        <summary>Como recebo o material depois de pagar?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>O pagamento é feito na Kiwify. Assim que ele é confirmado, você recebe o acesso no e-mail cadastrado na compra — as 150 receitas, o Guia Base, o plano de 30 dias e as listas de materiais de cada peça. Você acessa pelo celular, tablet ou computador, quando quiser.</p></div>
+      </details>
+      <details>
+        <summary>As peças são para presentear e decorar?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>Sim — esse é o propósito do material. As receitas foram feitas para você crochetar santinhas e peças católicas para presentear a família e os amigos — em batizados, primeira comunhão, Crisma, Dia das Mães e Natal — e para decorar a sua casa, o seu cantinho de oração e a paróquia. Só o material digital (as receitas em si) não deve ser repassado: ele é para o seu uso.</p></div>
+      </details>
+      <details>
+        <summary>Preciso comprar muito material para começar?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>Não. Cada receita traz a lista exata de materiais daquela peça, então você compra só o que vai usar. Dá para começar com os fios que você já tem em casa e ir comprando conforme as próximas ocasiões chegam.</p></div>
+      </details>
+      <details>
+        <summary>Sou iniciante no amigurumi. Por onde eu começo?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>Comece pelo Guia Base: ele revisa os pontos essenciais e as bases que se repetem nas receitas. Depois siga o plano de 30 dias desta página: a primeira peça na primeira semana, as peças rápidas na segunda, a primeira santa na terceira e o kit de presente na quarta. Você só precisa conhecer os pontos básicos (anel mágico, ponto baixo, aumento e diminuição). Se você nunca crochetou nada, aprenda esses pontos antes: este material é de receitas, não um curso de crochê do zero absoluto.</p></div>
+      </details>
+      <details>
+        <summary>Quais materiais eu preciso ter em casa?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>O básico do amigurumi: fios nas cores da peça, agulha de crochê compatível com o fio, enchimento, olhos de segurança, agulha de tapeçaria, tesoura e marcadores de ponto. E você não precisa comprar tudo de uma vez: cada uma das 150 receitas traz a lista exata de materiais daquela peça, então você compra só o que vai usar — e pode começar com os fios que já tem em casa.</p></div>
+      </details>
+      <details>
+        <summary>O pagamento é único ou é mensalidade?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>É pagamento único de R$37,90. Sem mensalidade e sem taxa extra para acessar as receitas, o Guia Base e o plano de 30 dias.</p></div>
+      </details>
+      <details>
+        <summary>E se eu não gostar? Tem garantia?<span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="ans"><p>Tem. Você tem 7 dias de garantia a partir da compra. Se não for para você, peça o reembolso pela Kiwify dentro do prazo e o valor é devolvido.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" aria-labelledby="final-titulo">
+    <h2 id="final-titulo">Seu próximo presente começa com a receita certa</h2>
+    <p class="lead">150 temas católicos prontos para crochetar, presentear e decorar — por menos do que você gastaria testando ideias no escuro.</p>
+    <a class="cta" href="https://pay.kiwify.com.br/AIO5jPL">QUERO AS 150 RECEITAS POR R$37,90</a>
+    <div class="secure">
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Pagamento único</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Garantia de 7 dias</span>
+    </div>
+    <p class="final-guarantee"><strong>Garantia de 7 dias:</strong> Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.</p>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Amigurumi Católico — 150 receitas de amigurumi com temas católicos, Guia Base, lista de materiais e plano de 30 dias.</p>
+  <p>Produto digital entregue pela Kiwify. Este produto não substitui um curso de crochê para iniciantes do zero.</p>
+</footer>
+
+<div class="sticky" aria-label="Comprar">
+  <div class="sp"><small>Pagamento único</small><strong>R$37,90</strong></div>
+  <a href="https://pay.kiwify.com.br/AIO5jPL">QUERO AS 150 RECEITAS POR R$37,90</a>
+</div>
+
+<script>
+  // FAQ: fecha os outros itens ao abrir um novo (comportamento de sanfona)
+  document.querySelectorAll('.faq details').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        document.querySelectorAll('.faq details').forEach(function(o){
+          if(o !== d) o.open = false;
+        });
+      }
+    });
+  });
+</script>
+
+<script>
+/* Rastreamento de funil de conversão — Amigurumi Católico
+   Eventos comportamentais via Meta Pixel (fbq). Nenhum dado pessoal é coletado
+   (sem e-mail, telefone ou CPF). Todos os disparos verificam se window.fbq existe,
+   para não gerar erro caso o pixel seja bloqueado. */
+(function(){
+  var PRODUCT = 'Amigurumi Católico';
+  var VALUE = 37.90;
+  var CURRENCY = 'BRL';
+  var CHECKOUT_URL = 'https://pay.kiwify.com.br/AIO5jPL';
+
+  function hasFbq(){ return typeof window.fbq === 'function'; }
+  function track(name, params){
+    if(!hasFbq()) return;
+    try{ window.fbq('track', name, params || {}); }catch(e){}
+  }
+  function trackCustom(name, params){
+    if(!hasFbq()) return;
+    try{ window.fbq('trackCustom', name, params || {}); }catch(e){}
+  }
+  function baseParams(extra){
+    var p = { content_name: PRODUCT };
+    if(extra){
+      for(var k in extra){
+        if(Object.prototype.hasOwnProperty.call(extra, k)) p[k] = extra[k];
+      }
+    }
+    return p;
+  }
+
+  /* ViewContent — ao carregar a página */
+  function fireViewContent(){
+    track('ViewContent', baseParams({ value: VALUE, currency: CURRENCY, content_type: 'product' }));
+  }
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', fireViewContent);
+  } else {
+    fireViewContent();
+  }
+
+  /* Profundidade de rolagem — uma vez por sessão, em 25/50/75/100% */
+  var scrollFired = {};
+  var SCROLL_KEY_PREFIX = 'funnel_scroll_amigurumi-catolico_';
+  function scrollStorageKey(pct){ return SCROLL_KEY_PREFIX + pct; }
+  function wasScrollFired(pct){
+    if(scrollFired[pct]) return true;
+    try{
+      if(window.sessionStorage && window.sessionStorage.getItem(scrollStorageKey(pct)) === '1'){
+        scrollFired[pct] = true;
+        return true;
+      }
+    }catch(e){}
+    return false;
+  }
+  function markScrollFired(pct){
+    scrollFired[pct] = true;
+    try{
+      if(window.sessionStorage) window.sessionStorage.setItem(scrollStorageKey(pct), '1');
+    }catch(e){}
+  }
+  var maxScroll = 0;
+  var SCROLL_EVENTS = [
+    { pct: 25,  name: 'ScrollDepth25' },
+    { pct: 50,  name: 'ScrollDepth50' },
+    { pct: 75,  name: 'ScrollDepth75' },
+    { pct: 100, name: 'ScrollDepth100' }
+  ];
+  function scrollPercent(){
+    var doc = document.documentElement;
+    var top = window.pageYOffset || doc.scrollTop || 0;
+    var height = doc.scrollHeight - window.innerHeight;
+    if(height <= 0) return 100;
+    var pct = Math.round((top / height) * 100);
+    return pct > 100 ? 100 : pct;
+  }
+  var scrollTicking = false;
+  function onScroll(){
+    if(scrollTicking) return;
+    scrollTicking = true;
+    var run = function(){
+      scrollTicking = false;
+      var pct = scrollPercent();
+      if(pct > maxScroll) maxScroll = pct;
+      for(var i = 0; i < SCROLL_EVENTS.length; i++){
+        var ev = SCROLL_EVENTS[i];
+        if(pct >= ev.pct && !wasScrollFired(ev.pct)){
+          trackCustom(ev.name, baseParams({ scroll_percent: ev.pct }));
+          markScrollFired(ev.pct);
+        }
+      }
+    };
+    if(window.requestAnimationFrame){ window.requestAnimationFrame(run); } else { run(); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* SectionView — uma vez por seção, via IntersectionObserver.
+     Também registra a última seção vista (usado no abandono). */
+  var lastSection = 'hero';
+  var sectionDefs = [
+    { name: 'hero',       el: document.querySelector('header.hero') },
+    { name: 'dor',        el: document.querySelector('section[aria-labelledby="dor-titulo"]') },
+    { name: 'galeria',    el: document.querySelector('section[aria-labelledby="galeria-titulo"]') },
+    { name: 'por-dentro', el: document.getElementById('dentro') },
+    { name: 'como',       el: document.querySelector('section[aria-labelledby="como-titulo"]') },
+    { name: 'plano',      el: document.querySelector('section[aria-labelledby="plano-titulo"]') },
+    { name: 'quem',       el: document.querySelector('section[aria-labelledby="quem-titulo"]') },
+    { name: 'oferta',     el: document.getElementById('comprar') },
+    { name: 'faq',        el: document.querySelector('section[aria-labelledby="faq-titulo"]') },
+    { name: 'final',      el: document.querySelector('section[aria-labelledby="final-titulo"]') }
+  ];
+  var sectionSeen = {};
+  function markSection(name){
+    lastSection = name;
+    if(!sectionSeen[name]){
+      sectionSeen[name] = true;
+      trackCustom('SectionView', baseParams({ section_name: name }));
+    }
+  }
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      for(var i = 0; i < entries.length; i++){
+        if(entries[i].isIntersecting){
+          var name = entries[i].target.getAttribute('data-funnel-section');
+          if(name){
+            markSection(name);
+            if(sectionSeen[name]) observer.unobserve(entries[i].target);
+          }
+        }
+      }
+    }, { threshold: 0.2 });
+    sectionDefs.forEach(function(def){
+      if(def.el){
+        def.el.setAttribute('data-funnel-section', def.name);
+        observer.observe(def.el);
+      }
+    });
+  } else {
+    /* Sem IntersectionObserver: marca apenas o que já está visível na tela */
+    sectionDefs.forEach(function(def){
+      if(def.el){
+        var r = def.el.getBoundingClientRect();
+        if(r.top < window.innerHeight && r.bottom > 0) markSection(def.name);
+      }
+    });
+  }
+
+  /* FAQOpened — quando uma pergunta do FAQ é aberta */
+  var faqItems = document.querySelectorAll('.faq details');
+  Array.prototype.forEach.call(faqItems, function(d, i){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        var q = '';
+        var s = d.querySelector('summary');
+        if(s) q = s.textContent.replace(/\s+/g, ' ').trim();
+        trackCustom('FAQOpened', baseParams({ faq_question: q, faq_index: i + 1 }));
+      }
+    });
+  });
+
+  /* CTAClick em todos os botões .cta (+ botão fixo) e InitiateCheckout
+     SOMENTE quando o href é exatamente o checkout real da Kiwify. */
+  function ctaLocation(el){
+    if(el.closest('.sticky')) return 'sticky';
+    if(el.closest('header.hero')) return 'hero';
+    if(el.closest('#comprar')) return 'oferta';
+    if(el.closest('section.final')) return 'final';
+    return 'meio';
+  }
+  var ctaButtons = document.querySelectorAll('.cta, .sticky a');
+  Array.prototype.forEach.call(ctaButtons, function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.textContent.replace(/\s+/g, ' ').trim();
+      trackCustom('CTAClick', baseParams({ button_location: ctaLocation(btn), button_text: text }));
+      var href = btn.getAttribute('href') || '';
+      if(href === CHECKOUT_URL){
+        track('InitiateCheckout', baseParams({ value: VALUE, currency: CURRENCY, content_type: 'product' }));
+      }
+    });
+  });
+
+  /* Tempo na página — 30s e 60s */
+  setTimeout(function(){ trackCustom('TimeOnPage30s', baseParams({ seconds: 30 })); }, 30000);
+  setTimeout(function(){ trackCustom('TimeOnPage60s', baseParams({ seconds: 60 })); }, 60000);
+
+  /* Abandono — ExitIntent (mouse saindo pelo topo, desktop) e PageHide (fechar/ocultar) */
+  var exitFired = false;
+  document.addEventListener('mouseout', function(e){
+    if(exitFired) return;
+    if(!e.relatedTarget && e.clientY <= 0){
+      exitFired = true;
+      var pct = scrollPercent();
+      if(pct > maxScroll) maxScroll = pct;
+      trackCustom('ExitIntent', baseParams({ last_section: lastSection, max_scroll: maxScroll }));
+    }
+  });
+  window.addEventListener('pagehide', function(){
+    var pct = scrollPercent();
+    if(pct > maxScroll) maxScroll = pct;
+    trackCustom('PageHide', baseParams({ last_section: lastSection, max_scroll: maxScroll }));
+  });
+})();
+</script>
+</body>
+</html>
